@@ -1,0 +1,90 @@
+{
+  "max_fragments": 2,
+  "target_stopping": true,
+  "results": [
+    {
+      "task_count": 40,
+      "algorithm_objective": 231.0,
+      "algorithm_elapsed_s": 2.572,
+      "algorithm_task_completion_rate": 0.975,
+      "algorithm_weighted_completion_rate": 0.9665271966527197,
+      "algorithm_feasible": true,
+      "algorithm_errors": "",
+      "algorithm_columns": 799,
+      "algorithm_rich_columns": 298,
+      "algorithm_selected_columns": 39
+    },
+    {
+      "task_count": 50,
+      "algorithm_objective": 273.0,
+      "algorithm_elapsed_s": 3.376,
+      "algorithm_task_completion_rate": 0.98,
+      "algorithm_weighted_completion_rate": 0.9715302491103203,
+      "algorithm_feasible": true,
+      "algorithm_errors": "",
+      "algorithm_columns": 998,
+      "algorithm_rich_columns": 371,
+      "algorithm_selected_columns": 49
+    },
+    {
+      "task_count": 60,
+      "algorithm_objective": 342.0,
+      "algorithm_elapsed_s": 5.051,
+      "algorithm_task_completion_rate": 1.0,
+      "algorithm_weighted_completion_rate": 1.0,
+      "algorithm_feasible": true,
+      "algorithm_errors": "",
+      "algorithm_columns": 1198,
+      "algorithm_rich_columns": 447,
+      "algorithm_selected_columns": 60
+    },
+    {
+      "task_count": 70,
+      "algorithm_objective": 386.0,
+      "algorithm_elapsed_s": 6.781,
+      "algorithm_task_completion_rate": 0.9857142857142858,
+      "algorithm_weighted_completion_rate": 0.9897435897435898,
+      "algorithm_feasible": true,
+      "algorithm_errors": "",
+      "algorithm_columns": 1399,
+      "algorithm_rich_columns": 523,
+      "algorithm_selected_columns": 69
+    },
+    {
+      "task_count": 80,
+      "algorithm_objective": 456.0,
+      "algorithm_elapsed_s": 8.468,
+      "algorithm_task_completion_rate": 0.975,
+      "algorithm_weighted_completion_rate": 0.9827586206896551,
+      "algorithm_feasible": true,
+      "algorithm_errors": "",
+      "algorithm_columns": 1600,
+      "algorithm_rich_columns": 598,
+      "algorithm_selected_columns": 78
+    },
+    {
+      "task_count": 90,
+      "algorithm_objective": 511.0,
+      "algorithm_elapsed_s": 11.908,
+      "algorithm_task_completion_rate": 0.9888888888888889,
+      "algorithm_weighted_completion_rate": 0.9922330097087378,
+      "algorithm_feasible": true,
+      "algorithm_errors": "",
+      "algorithm_columns": 1800,
+      "algorithm_rich_columns": 674,
+      "algorithm_selected_columns": 89
+    },
+    {
+      "task_count": 100,
+      "algorithm_objective": 577.0,
+      "algorithm_elapsed_s": 23.144,
+      "algorithm_task_completion_rate": 0.99,
+      "algorithm_weighted_completion_rate": 0.9931153184165232,
+      "algorithm_feasible": true,
+      "algorithm_errors": "",
+      "algorithm_columns": 2000,
+      "algorithm_rich_columns": 749,
+      "algorithm_selected_columns": 99
+    }
+  ]
+}

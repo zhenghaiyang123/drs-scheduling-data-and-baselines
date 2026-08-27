@@ -1,0 +1,8 @@
+task_count,algorithm_objective,algorithm_elapsed_s,algorithm_task_completion_rate,algorithm_weighted_completion_rate,algorithm_feasible,algorithm_errors,algorithm_columns,algorithm_rich_columns,algorithm_selected_columns,gurobi_objective,gurobi_bound,gurobi_mip_gap,gurobi_status,gurobi_elapsed_s,gurobi_candidate_count,gurobi_capped_task_count,gurobi_cap_active,gurobi_strict_validation,objective_matches_optimum_or_bound,observed_speed_ratio
+40,231.0,2.572,0.975,0.9665271966527197,True,,799,298,39,231.0,231.0,0.0,OPTIMAL,120.154,61850,6,True,True,True,46.718
+50,273.0,3.376,0.98,0.9715302491103203,True,,998,371,49,273.0,273.0,0.0,OPTIMAL,194.442,90963,9,True,True,True,57.593
+60,342.0,5.051,1.0,1.0,True,,1198,447,60,342.0,342.0,0.0,OPTIMAL,520.941,114311,13,True,True,True,103.139
+70,386.0,6.781,0.9857142857142858,0.9897435897435898,True,,1399,523,69,386.0,386.0,0.0,OPTIMAL,1016.723,150695,21,True,True,True,149.943
+80,456.0,8.468,0.975,0.9827586206896551,True,,1600,598,78,456.0,456.0,0.0,OPTIMAL,1499.486,180672,28,True,True,True,177.07
+90,511.0,11.908,0.9888888888888889,0.9922330097087378,True,,1800,674,89,511.0,511.0,0.0,OPTIMAL,2185.66,214802,37,True,True,True,183.54
+100,577.0,23.144,0.99,0.9931153184165232,True,,2000,749,99,540.0,577.0,0.06851851851851852,TIME_LIMIT,3631.714,241955,42,True,True,True,156.916

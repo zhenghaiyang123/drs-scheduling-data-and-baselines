@@ -1,0 +1,202 @@
+{'strict_mip_memory': {'candidates': {'rss_mb': 58.28515625, 'peak_rss_mb': 59.5546875}}}
+Set parameter LicenseID to value 2846188
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 3600
+Set parameter Threads to value 1
+Set parameter Seed to value 42
+Set parameter Presolve to value 0
+Set parameter PreSparsify to value -1
+Set parameter Method to value 2
+Set parameter Crossover to value 1
+Set parameter NodeMethod to value 1
+Set parameter SoftMemLimit to value 8
+Set parameter MIPFocus to value 1
+Set parameter Heuristics to value 0.2
+Set parameter NodefileStart to value 0.5
+Set parameter NoRelHeurTime to value 0
+{'strict_mip_memory': {'ma_lane_variables': {'rss_mb': 166.47265625, 'peak_rss_mb': 166.47265625}}}
+{'strict_mip_memory': {'variables_and_task_rows': {'rss_mb': 210.484375, 'peak_rss_mb': 210.484375}}}
+{'strict_mip_memory': {'sa_user_switch_rows': {'rss_mb': 264.85546875, 'peak_rss_mb': 276.4921875}}}
+{'strict_mip_memory': {'ma_user_switch_rows': {'rss_mb': 317.31640625, 'peak_rss_mb': 318.2421875}}}
+{'strict_mip_memory': {'interval_family_terminal': {'rss_mb': 335.36328125, 'peak_rss_mb': 355.0625}}}
+{'strict_mip_memory': {'interval_family_block': {'rss_mb': 369.4609375, 'peak_rss_mb': 373.37890625}}}
+{'strict_mip_memory': {'interval_family_capacity': {'rss_mb': 379.12890625, 'peak_rss_mb': 379.12890625}}}
+{'strict_mip_memory': {'interval_family_beam': {'rss_mb': 380.6953125, 'peak_rss_mb': 380.6953125}}}
+{'strict_mip_memory': {'interval_family_correlator': {'rss_mb': 381.4140625, 'peak_rss_mb': 382.23828125}}}
+{'strict_mip_memory': {'interval_family_aggregate': {'rss_mb': 385.6484375, 'peak_rss_mb': 385.6484375}}}
+{'strict_mip_memory': {'interval_family_ma_lane': {'rss_mb': 403.40234375, 'peak_rss_mb': 405.26953125}}}
+{'strict_mip_memory': {'model_updated': {'rss_mb': 504.09765625, 'peak_rss_mb': 504.09765625}}}
+{'strict_mip_build': {'raw_candidate_count': 180700, 'raw_candidate_count_is_lower_bound': True, 'kept_candidate_count': 180672, 'capped_task_count': 28, 'kept_task_provider_pair_count': 199, 'kept_task_provider_window_count': 614, 'kept_candidate_mode_counts': {'CDM-4': 12703, 'CF-2X3': 29758, 'FDM-2': 5323, 'SA': 132888}, 'raw_candidates_per_task': {'DM_Satellite1110401_20250814165533': 5001, 'CM_Satellite1111002_20250814164921': 336, 'CM_Satellite1110910_20250814230024__V43CAL_00311': 27, 'CM_Satellite1110806_20250814045009': 88, 'DM_Satellite1111005_20250814074242': 5001, 'CM_Satellite1110409_20250814122052': 384, 'DM_Satellite1110310_20250815031648': 4804, 'DM_Satellite1110205_20250814134555__V43CAL_00074': 1144, 'DM_Satellite1110306_20250814203349': 5001, 'CM_Satellite1110409_20250814192912': 40, 'DM_Satellite1110106_20250814050404': 5001, 'DM_Satellite1110202_20250814220955': 1613, 'CM_Satellite1110603_20250814154330': 192, 'CM_Satellite1110608_20250814100909__V43CAL_00202': 144, 'DM_Satellite1110104_20250814073217__V43CAL_00115': 5001, 'DM_Satellite1110606_20250815024708': 2094, 'CM_Satellite1110207_20250814143138__V43CAL_00307': 288, 'DM_Satellite1110803_20250814194027': 4483, 'DM_Satellite1110901_20250814042227__V43CAL_00051': 5001, 'CM_Satellite1110902_20250814050048': 104, 'DM_Satellite1111001_20250814100015': 5001, 'DM_Satellite1110709_20250814093522': 5001, 'DM_Satellite1110906_20250814044633': 5001, 'DM_Satellite1110903_20250814210611': 5001, 'DM_Satellite1110309_20250815022750': 3582, 'CM_Satellite1110902_20250814050048__V43CAL_00175': 96, 'CM_Satellite1110801_20250814174746': 96, 'CM_Satellite1110807_20250814120519': 200, 'DM_Satellite1110706_20250814144147__V43CAL_00016': 5001, 'DM_Satellite1110302_20250814194310': 5001, 'DM_Satellite1110807_20250814154152': 5001, 'CM_Satellite1110305_20250814063000__V43CAL_00245': 200, 'CM_Satellite1110107_20250814153526__V43CAL_00235': 240, 'DM_Satellite1110801_20250814093544': 5001, 'CM_Satellite1110903_20250814190736': 252, 'CM_Satellite111_20250814233546': 48, 'DM_Satellite1111006_20250814164013__V43CAL_00091': 5001, 'DM_Satellite1110403_20250814195306': 5001, 'CM_Satellite1110406_20250814071306': 184, 'DM_Satellite1110505_20250814051013__V43CAL_00037': 5001, 'CM_Satellite1110504_20250814050622': 380, 'DM_Satellite1110105_20250814141124': 5001, 'DM_Satellite1110307_20250814144714': 5001, 'CM_Satellite1111007_20250814115943__V43CAL_00314': 56, 'CM_Satellite1111004_20250814204243': 171, 'CM_Satellite1111001_20250814045026__V43CAL_00300': 384, 'DM_Satellite1110107_20250814173857': 5001, 'CM_Satellite1111004_20250814154754': 208, 'CM_Satellite1110904_20250814185442': 184, 'CM_Satellite1110410_20250814220214__V43CAL_00156': 63, 'DM_Satellite1110904_20250814140328': 4767, 'CM_Satellite1110705_20250815010227__V43CAL_00263': 48, 'DM_Satellite1111009_20250814081625': 1695, 'CM_Satellite1111001_20250814071511': 312, 'DM_Satellite1110910_20250814075439': 3211, 'DM_Satellite1110908_20250814071853': 5001, 'CM_Satellite1110202_20250814153544': 156, 'CM_Satellite1110910_20250814173718': 176, 'CM_Satellite1110309_20250814115454__V43CAL_00130': 312, 'CM_Satellite1110605_20250814184551': 162, 'DM_Satellite1110605_20250814164713': 5001, 'DM_Satellite1111002_20250814064041': 5001, 'CM_Satellite1110405_20250814045102': 384, 'CM_Satellite111_20250815021424': 56, 'CM_Satellite1110907_20250814064928': 225, 'DM_Satellite1110609_20250814232814': 1660, 'DM_Satellite1110204_20250814103458': 1224, 'CM_Satellite1110305_20250814121804': 120, 'CM_Satellite1110203_20250814043516': 392, 'CM_Satellite1110205_20250814094133': 152, 'DM_Satellite1110407_20250814083656': 5001, 'DM_Satellite1110101_20250814071210': 5001, 'DM_Satellite1110208_20250814161419': 2892, 'CM_Satellite1110604_20250815021556': 32, 'DM_Satellite1111007_20250814080055': 5001, 'CM_Satellite1110608_20250814100909__V43CAL_00146': 72, 'DM_Satellite1110301_20250814041459': 5001, 'CM_Satellite1110804_20250814190824__V43CAL_00189': 315, 'CM_Satellite1110201_20250814043936': 224, 'DM_Satellite1110809_20250814045653': 5001}, 'raw_candidates_per_task_are_lower_bounds': ['DM_Satellite1110101_20250814071210', 'DM_Satellite1110104_20250814073217__V43CAL_00115', 'DM_Satellite1110105_20250814141124', 'DM_Satellite1110106_20250814050404', 'DM_Satellite1110107_20250814173857', 'DM_Satellite1110301_20250814041459', 'DM_Satellite1110302_20250814194310', 'DM_Satellite1110306_20250814203349', 'DM_Satellite1110307_20250814144714', 'DM_Satellite1110401_20250814165533', 'DM_Satellite1110403_20250814195306', 'DM_Satellite1110407_20250814083656', 'DM_Satellite1110505_20250814051013__V43CAL_00037', 'DM_Satellite1110605_20250814164713', 'DM_Satellite1110706_20250814144147__V43CAL_00016', 'DM_Satellite1110709_20250814093522', 'DM_Satellite1110801_20250814093544', 'DM_Satellite1110807_20250814154152', 'DM_Satellite1110809_20250814045653', 'DM_Satellite1110901_20250814042227__V43CAL_00051', 'DM_Satellite1110903_20250814210611', 'DM_Satellite1110906_20250814044633', 'DM_Satellite1110908_20250814071853', 'DM_Satellite1111001_20250814100015', 'DM_Satellite1111002_20250814064041', 'DM_Satellite1111005_20250814074242', 'DM_Satellite1111006_20250814164013__V43CAL_00091', 'DM_Satellite1111007_20250814080055'], 'kept_candidates_per_task': {'DM_Satellite1110401_20250814165533': 5000, 'CM_Satellite1111002_20250814164921': 336, 'CM_Satellite1110910_20250814230024__V43CAL_00311': 27, 'CM_Satellite1110806_20250814045009': 88, 'DM_Satellite1111005_20250814074242': 5000, 'CM_Satellite1110409_20250814122052': 384, 'DM_Satellite1110310_20250815031648': 4804, 'DM_Satellite1110205_20250814134555__V43CAL_00074': 1144, 'DM_Satellite1110306_20250814203349': 5000, 'CM_Satellite1110409_20250814192912': 40, 'DM_Satellite1110106_20250814050404': 5000, 'DM_Satellite1110202_20250814220955': 1613, 'CM_Satellite1110603_20250814154330': 192, 'CM_Satellite1110608_20250814100909__V43CAL_00202': 144, 'DM_Satellite1110104_20250814073217__V43CAL_00115': 5000, 'DM_Satellite1110606_20250815024708': 2094, 'CM_Satellite1110207_20250814143138__V43CAL_00307': 288, 'DM_Satellite1110803_20250814194027': 4483, 'DM_Satellite1110901_20250814042227__V43CAL_00051': 5000, 'CM_Satellite1110902_20250814050048': 104, 'DM_Satellite1111001_20250814100015': 5000, 'DM_Satellite1110709_20250814093522': 5000, 'DM_Satellite1110906_20250814044633': 5000, 'DM_Satellite1110903_20250814210611': 5000, 'DM_Satellite1110309_20250815022750': 3582, 'CM_Satellite1110902_20250814050048__V43CAL_00175': 96, 'CM_Satellite1110801_20250814174746': 96, 'CM_Satellite1110807_20250814120519': 200, 'DM_Satellite1110706_20250814144147__V43CAL_00016': 5000, 'DM_Satellite1110302_20250814194310': 5000, 'DM_Satellite1110807_20250814154152': 5000, 'CM_Satellite1110305_20250814063000__V43CAL_00245': 200, 'CM_Satellite1110107_20250814153526__V43CAL_00235': 240, 'DM_Satellite1110801_20250814093544': 5000, 'CM_Satellite1110903_20250814190736': 252, 'CM_Satellite111_20250814233546': 48, 'DM_Satellite1111006_20250814164013__V43CAL_00091': 5000, 'DM_Satellite1110403_20250814195306': 5000, 'CM_Satellite1110406_20250814071306': 184, 'DM_Satellite1110505_20250814051013__V43CAL_00037': 5000, 'CM_Satellite1110504_20250814050622': 380, 'DM_Satellite1110105_20250814141124': 5000, 'DM_Satellite1110307_20250814144714': 5000, 'CM_Satellite1111007_20250814115943__V43CAL_00314': 56, 'CM_Satellite1111004_20250814204243': 171, 'CM_Satellite1111001_20250814045026__V43CAL_00300': 384, 'DM_Satellite1110107_20250814173857': 5000, 'CM_Satellite1111004_20250814154754': 208, 'CM_Satellite1110904_20250814185442': 184, 'CM_Satellite1110410_20250814220214__V43CAL_00156': 63, 'DM_Satellite1110904_20250814140328': 4767, 'CM_Satellite1110705_20250815010227__V43CAL_00263': 48, 'DM_Satellite1111009_20250814081625': 1695, 'CM_Satellite1111001_20250814071511': 312, 'DM_Satellite1110910_20250814075439': 3211, 'DM_Satellite1110908_20250814071853': 5000, 'CM_Satellite1110202_20250814153544': 156, 'CM_Satellite1110910_20250814173718': 176, 'CM_Satellite1110309_20250814115454__V43CAL_00130': 312, 'CM_Satellite1110605_20250814184551': 162, 'DM_Satellite1110605_20250814164713': 5000, 'DM_Satellite1111002_20250814064041': 5000, 'CM_Satellite1110405_20250814045102': 384, 'CM_Satellite111_20250815021424': 56, 'CM_Satellite1110907_20250814064928': 225, 'DM_Satellite1110609_20250814232814': 1660, 'DM_Satellite1110204_20250814103458': 1224, 'CM_Satellite1110305_20250814121804': 120, 'CM_Satellite1110203_20250814043516': 392, 'CM_Satellite1110205_20250814094133': 152, 'DM_Satellite1110407_20250814083656': 5000, 'DM_Satellite1110101_20250814071210': 5000, 'DM_Satellite1110208_20250814161419': 2892, 'CM_Satellite1110604_20250815021556': 32, 'DM_Satellite1111007_20250814080055': 5000, 'CM_Satellite1110608_20250814100909__V43CAL_00146': 72, 'DM_Satellite1110301_20250814041459': 5000, 'CM_Satellite1110804_20250814190824__V43CAL_00189': 315, 'CM_Satellite1110201_20250814043936': 224, 'DM_Satellite1110809_20250814045653': 5000}, 'candidate_generation_s': 0.7721644770354033, 'objective_audit': {'theoretical_objective_bound': 464.0, 'objective_coeff_count_expected': 80, 'explicit_model_upper_bound': True}, 'gurobi_cold_start_parameters': {'presolve': 0, 'pre_sparsify': -1, 'root_method': 2, 'root_crossover': 1, 'node_method': 1, 'no_rel_heur_time_s': 0.0, 'soft_mem_limit_gb': 8.0, 'mip_focus': 1, 'heuristics': 0.2, 'nodefile_start_gb': 0.5, 'no_rel_heuristic_s': 0.0, 'external_mip_start': False}, 'exact_atom_count': 8636, 'interval_load_formulation': {'terminal': {'stream_count': 59, 'interval_count': 180672, 'load_variable_count': 8159, 'balance_row_count': 8159, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 1.0, 'stream_scale_max': 1.0}, 'block': {'stream_count': 14, 'interval_count': 180672, 'load_variable_count': 24008, 'balance_row_count': 24008, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 1.0, 'stream_scale_max': 1.0}, 'capacity': {'stream_count': 15, 'interval_count': 132706, 'load_variable_count': 22951, 'balance_row_count': 22951, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 1.0, 'stream_scale_max': 1.0}, 'beam': {'stream_count': 3, 'interval_count': 47784, 'load_variable_count': 4901, 'balance_row_count': 4901, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 2.0, 'stream_scale_max': 4.0}, 'correlator': {'stream_count': 3, 'interval_count': 47784, 'load_variable_count': 4901, 'balance_row_count': 4901, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 2.0, 'stream_scale_max': 4.0}, 'aggregate': {'stream_count': 3, 'interval_count': 58443, 'load_variable_count': 11395, 'balance_row_count': 11395, 'activation_row_count': 11395, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 12.0, 'stream_scale_max': 15.0}, 'ma_lane': {'stream_count': 4, 'interval_count': 150732, 'load_variable_count': 9605, 'balance_row_count': 9605, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 1.0, 'stream_scale_max': 1.0}}, 'interval_preparation_term_count': 10659, 'sa_user_switch_row_count': 128073, 'sa_user_switch_predecessor_term_count': 19085697, 'sa_user_switching': {'row_count': 128073, 'predecessor_terms': 19085697, 'switch_row_count': 128073, 'switch_predecessor_term_count': 19085697, 'prefix_variable_count': 24669, 'prefix_row_count': 24669, 'prefix_relation_nonzeros': 314873, 'fallback_resource_count': 0, 'prefix_count_scale_min': 91.20855223058855, 'prefix_count_scale_max': 198.5371501759809, 'formulation': 'cumulative_prefix_with_heterogeneous_fallback'}, 'ma_user_switch_row_count': 133873, 'ma_user_switch_predecessor_term_count': 6678233, 'ma_switching': {'row_count': 133873, 'predecessor_terms': 6678233, 'switch_row_count': 133873, 'switch_predecessor_term_count': 6678233, 'prefix_variable_count': 19121, 'prefix_row_count': 19121, 'prefix_relation_nonzeros': 339486, 'fallback_provider_count': 0, 'prefix_count_scale_min': 112.70758625753636, 'prefix_count_scale_max': 218.5955168799214, 'formulation': 'cumulative_lane_prefix_with_heterogeneous_fallback', 'lane_variable_count': 150732, 'lane_assignment_row_count': 47784, 'lane_interval_formulation': {'stream_count': 4, 'interval_count': 150732, 'load_variable_count': 9605, 'balance_row_count': 9605, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 1.0, 'stream_scale_max': 1.0}}, 'indexed_terminal_row_count': 8159, 'indexed_block_row_count': 24008, 'indexed_capacity_row_count': 44148, 'indexed_preparation_atom_term_count': 10659, 'redundant_atomic_row_count_skipped': 0, 'memory_by_phase_mb': {'candidates': {'rss_mb': 58.28515625, 'peak_rss_mb': 59.5546875}, 'ma_lane_variables': {'rss_mb': 166.47265625, 'peak_rss_mb': 166.47265625}, 'variables_and_task_rows': {'rss_mb': 210.484375, 'peak_rss_mb': 210.484375}, 'sa_user_switch_rows': {'rss_mb': 264.85546875, 'peak_rss_mb': 276.4921875}, 'ma_user_switch_rows': {'rss_mb': 317.31640625, 'peak_rss_mb': 318.2421875}, 'interval_family_terminal': {'rss_mb': 335.36328125, 'peak_rss_mb': 355.0625}, 'interval_family_block': {'rss_mb': 369.4609375, 'peak_rss_mb': 373.37890625}, 'interval_family_capacity': {'rss_mb': 379.12890625, 'peak_rss_mb': 379.12890625}, 'interval_family_beam': {'rss_mb': 380.6953125, 'peak_rss_mb': 380.6953125}, 'interval_family_correlator': {'rss_mb': 381.4140625, 'peak_rss_mb': 382.23828125}, 'interval_family_aggregate': {'rss_mb': 385.6484375, 'peak_rss_mb': 385.6484375}, 'interval_family_ma_lane': {'rss_mb': 403.40234375, 'peak_rss_mb': 405.26953125}, 'model_updated': {'rss_mb': 504.09765625, 'peak_rss_mb': 504.09765625}}, 'model_build_s': 21.723558492958546, 'num_variables': 494368, 'num_constraints': 545665, 'num_nonzeros': 4558275}}
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4314 CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  3600
+SoftMemLimit  8
+Method  2
+Crossover  1
+Heuristics  0.2
+MIPFocus  1
+NodefileStart  0.5
+NodeMethod  1
+Presolve  0
+Seed  42
+Threads  1
+
+Optimize a model with 545665 rows, 494368 columns and 4558275 nonzeros (Max)
+Model fingerprint: 0x2a6e32fb
+Model has 80 linear objective coefficients
+Variable types: 129710 continuous, 364658 integer (364658 binary)
+Coefficient statistics:
+  Matrix range     [5e-04, 1e+02]
+  Objective range  [1e+00, 1e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [5e-03, 4e+00]
+
+Found heuristic solution: objective -0.0000000
+Variable types: 74980 continuous, 419388 integer (419388 binary)
+
+Root barrier log...
+
+Elapsed ordering time = 5s
+Elapsed ordering time = 10s
+Elapsed ordering time = 15s
+Elapsed ordering time = 20s
+Elapsed ordering time = 25s
+Ordering time: 26.20s
+
+Barrier statistics:
+ Dense cols : 505
+ AA' NZ     : 2.996e+07
+ Factor NZ  : 2.076e+08 (roughly 2.0 GB of memory)
+ Factor Ops : 2.225e+11 (roughly 5 seconds per iteration)
+ Threads    : 1
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   2.13663601e+04  1.72803752e+06  1.76e+05 2.76e-01  1.92e+02    54s
+   1   8.69159051e+03  1.75691814e+06  6.90e+04 6.05e+01  7.75e+01    66s
+   2   1.66717527e+03  1.55750931e+06  1.00e+04 3.87e+01  1.26e+01    80s
+   3   9.81469831e+02  9.30364512e+05  4.30e+03 1.40e+00  5.24e+00    95s
+   4   5.98911955e+02  4.99941482e+05  1.13e+03 2.08e-01  1.46e+00   111s
+   5   5.25456287e+02  2.84864905e+05  5.13e+02 7.56e-02  6.62e-01   125s
+   6   4.86726993e+02  1.36926414e+05  1.90e+02 2.17e-02  2.53e-01   140s
+   7   4.76567631e+02  6.57983153e+04  1.07e+02 7.94e-03  1.26e-01   155s
+   8   4.53490559e+02  3.75413634e+04  4.17e+01 3.53e-03  5.63e-02   170s
+   9   4.53509557e+02  2.28018435e+04  1.52e+01 1.93e-03  2.65e-02   186s
+  10   4.54657197e+02  7.19298361e+03  3.20e+00 4.27e-04  6.96e-03   205s
+  11   4.55352932e+02  2.64415284e+03  7.40e-01 1.26e-04  2.04e-03   219s
+  12   4.55710958e+02  1.29560351e+03  1.90e-01 4.72e-05  7.24e-04   237s
+  13   4.55869935e+02  7.90354857e+02  6.95e-02 1.93e-05  2.85e-04   249s
+  14   4.55976183e+02  5.39832983e+02  6.20e-03 6.55e-05  6.57e-05   268s
+  15   4.55992865e+02  4.56908794e+02  4.14e-04 1.04e-05  9.53e-07   285s
+  16   4.55999994e+02  4.56000900e+02  9.80e-08 3.93e-07  7.36e-10   298s
+  17   4.56000000e+02  4.56000001e+02  2.29e-10 1.10e-11  6.75e-13   314s
+
+Barrier solved model in 17 iterations and 314.04 seconds (156.26 work units)
+Optimal objective 4.56000000e+02
+
+
+Root crossover log...
+
+  500639 variables added to crossover basis                      316s
+
+   22807 DPushes remaining with DInf 0.0000000e+00               316s
+       0 DPushes remaining with DInf 0.0000000e+00               317s
+
+  151597 PPushes remaining with PInf 0.0000000e+00               317s
+  111271 PPushes remaining with PInf 0.0000000e+00               327s
+   90891 PPushes remaining with PInf 0.0000000e+00               331s
+   72621 PPushes remaining with PInf 0.0000000e+00               338s
+   64135 PPushes remaining with PInf 0.0000000e+00               340s
+   49417 PPushes remaining with PInf 0.0000000e+00               348s
+   45754 PPushes remaining with PInf 0.0000000e+00               350s
+   35775 PPushes remaining with PInf 0.0000000e+00               356s
+   28643 PPushes remaining with PInf 0.0000000e+00               361s
+    7314 PPushes remaining with PInf 0.0000000e+00               386s
+       0 PPushes remaining with PInf 0.0000000e+00               397s
+
+  Push phase complete: Pinf 0.0000000e+00, Dinf 0.0000000e+00    397s
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+  160417    4.5600000e+02   0.000000e+00   0.000000e+00    398s
+Crossover time: 83.37 seconds (100.82 work units)
+
+Root relaxation: objective 4.560000e+02, 160417 iterations, 394.07 seconds (254.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  456.00000    0 3096   -0.00000  456.00000      -     -  471s
+     0     0  456.00000    0 3093   -0.00000  456.00000      -     -  480s
+H    0     0                     249.0000000  456.00000  83.1%     -  499s
+     0     0  456.00000    0 4751  249.00000  456.00000  83.1%     -  555s
+     0     0  456.00000    0 4665  249.00000  456.00000  83.1%     -  556s
+H    0     0                     396.0000000  456.00000  15.2%     -  575s
+     0     0  456.00000    0 5554  396.00000  456.00000  15.2%     -  589s
+     0     0  456.00000    0 3508  396.00000  456.00000  15.2%     -  614s
+     0     0  456.00000    0 3439  396.00000  456.00000  15.2%     -  615s
+     0     0  456.00000    0 3453  396.00000  456.00000  15.2%     -  616s
+     0     0  456.00000    0 3445  396.00000  456.00000  15.2%     -  616s
+     0     0  456.00000    0 3446  396.00000  456.00000  15.2%     -  617s
+     0     0  456.00000    0 3434  396.00000  456.00000  15.2%     -  617s
+     0     0  456.00000    0 3440  396.00000  456.00000  15.2%     -  618s
+     0     0  456.00000    0 3443  396.00000  456.00000  15.2%     -  618s
+     0     0  456.00000    0 3443  396.00000  456.00000  15.2%     -  619s
+     0     0  456.00000    0  694  396.00000  456.00000  15.2%     -  693s
+H    0     0                     426.0000000  456.00000  7.04%     -  718s
+     0     0  456.00000    0 1034  426.00000  456.00000  7.04%     -  725s
+     0     0  456.00000    0 2774  426.00000  456.00000  7.04%     -  739s
+     0     0  456.00000    0 2647  426.00000  456.00000  7.04%     -  740s
+     0     0  456.00000    0 2634  426.00000  456.00000  7.04%     -  740s
+     0     0  456.00000    0 2634  426.00000  456.00000  7.04%     -  740s
+     0     0  456.00000    0  678  426.00000  456.00000  7.04%     -  828s
+H    0     0                     449.0000000  456.00000  1.56%     -  845s
+     0     0  456.00000    0  679  449.00000  456.00000  1.56%     -  849s
+     0     0  456.00000    0  743  449.00000  456.00000  1.56%     -  850s
+     0     0  456.00000    0 2282  449.00000  456.00000  1.56%     -  880s
+     0     0  456.00000    0 2278  449.00000  456.00000  1.56%     -  881s
+     0     0  456.00000    0  596  449.00000  456.00000  1.56%     - 1029s
+H    0     0                     450.0000000  456.00000  1.33%     - 1040s
+     0     0  456.00000    0  690  450.00000  456.00000  1.33%     - 1048s
+     0     0  456.00000    0  745  450.00000  456.00000  1.33%     - 1048s
+     0     0  456.00000    0 1088  450.00000  456.00000  1.33%     - 1061s
+     0     0  456.00000    0  518  450.00000  456.00000  1.33%     - 1149s
+H    0     0                     456.0000000  456.00000  0.00%     - 1475s
+
+Cutting planes:
+  Gomory: 37
+  Cover: 242
+  Implied bound: 92
+  Clique: 449
+  MIR: 56
+  Knapsack: 2
+  StrongCG: 31
+  Flow cover: 40
+  GUB cover: 96
+  Zero half: 68
+  Network: 64
+  RLT: 499
+  Relax-and-lift: 58
+  BQP: 244
+  PSD: 1
+
+Explored 1 nodes (358476 simplex iterations) in 1475.90 seconds (1198.12 work units)
+Thread count was 1 (of 64 available processors)
+
+Solution count 7: 456 450 449 ... -0
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.560000000000e+02, best bound 4.560000000000e+02, gap 0.0000%
+{
+  "objective": 456.0,
+  "objective_bound": 456.0,
+  "mip_gap": 0.0,
+  "solver_status_name": "OPTIMAL",
+  "feasible": true
+}
