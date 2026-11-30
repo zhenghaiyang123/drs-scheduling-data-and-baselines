@@ -1,0 +1,493 @@
+{
+  "continuous_count": 400,
+  "coverage_repair": {
+    "repairs": [
+      {
+        "new_start_s": 14665.0,
+        "new_stop_s": 17000.0,
+        "old_start_s": 16639.0,
+        "old_stop_s": 18974.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110103_20250814083719"
+      },
+      {
+        "new_start_s": 72803.0,
+        "new_stop_s": 76027.0,
+        "old_start_s": 75670.0,
+        "old_stop_s": 78894.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110103_20250815010110"
+      },
+      {
+        "new_start_s": 38999.0,
+        "new_stop_s": 42339.0,
+        "old_start_s": 41829.0,
+        "old_stop_s": 45169.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110108_20250814153709"
+      },
+      {
+        "new_start_s": 42121.0,
+        "new_stop_s": 44509.0,
+        "old_start_s": 40146.0,
+        "old_stop_s": 42534.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110201_20250814150906"
+      },
+      {
+        "new_start_s": 2595.0,
+        "new_stop_s": 4691.0,
+        "old_start_s": 46.0,
+        "old_stop_s": 2142.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110204_20250814040046"
+      },
+      {
+        "new_start_s": 48535.0,
+        "new_stop_s": 51929.0,
+        "old_start_s": 51372.0,
+        "old_stop_s": 54766.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110204_20250814181612"
+      },
+      {
+        "new_start_s": 48535.0,
+        "new_stop_s": 51929.0,
+        "old_start_s": 51372.0,
+        "old_stop_s": 54766.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110204_20250814181612__V43CAL_00179"
+      },
+      {
+        "new_start_s": 48535.0,
+        "new_stop_s": 51929.0,
+        "old_start_s": 51372.0,
+        "old_stop_s": 54766.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110204_20250814181612__V43CAL_00285"
+      },
+      {
+        "new_start_s": 65160.0,
+        "new_stop_s": 67488.0,
+        "old_start_s": 67058.0,
+        "old_stop_s": 69386.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110204_20250814223738"
+      },
+      {
+        "new_start_s": 10186.0,
+        "new_stop_s": 12551.0,
+        "old_start_s": 12101.0,
+        "old_stop_s": 14466.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110207_20250814072141"
+      },
+      {
+        "new_start_s": 51443.0,
+        "new_stop_s": 53522.0,
+        "old_start_s": 49833.0,
+        "old_stop_s": 51912.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110208_20250814175033"
+      },
+      {
+        "new_start_s": 15685.0,
+        "new_stop_s": 17643.0,
+        "old_start_s": 17612.0,
+        "old_stop_s": 19570.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110309_20250814085332"
+      },
+      {
+        "new_start_s": 8800.0,
+        "new_stop_s": 12007.0,
+        "old_start_s": 11586.0,
+        "old_stop_s": 14793.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110406_20250814071306"
+      },
+      {
+        "new_start_s": 76522.0,
+        "new_stop_s": 78354.0,
+        "old_start_s": 75142.0,
+        "old_stop_s": 76974.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110501_20250815005222"
+      },
+      {
+        "new_start_s": 73660.0,
+        "new_stop_s": 76208.0,
+        "old_start_s": 71271.0,
+        "old_stop_s": 73819.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110505_20250814234751"
+      },
+      {
+        "new_start_s": 62833.0,
+        "new_stop_s": 65860.0,
+        "old_start_s": 60323.0,
+        "old_stop_s": 63350.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110510_20250814204523"
+      },
+      {
+        "new_start_s": 37947.0,
+        "new_stop_s": 40034.0,
+        "old_start_s": 36214.0,
+        "old_stop_s": 38301.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110602_20250814140334"
+      },
+      {
+        "new_start_s": 44390.0,
+        "new_stop_s": 46738.0,
+        "old_start_s": 42210.0,
+        "old_stop_s": 44558.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110603_20250814154330"
+      },
+      {
+        "new_start_s": 44390.0,
+        "new_stop_s": 46738.0,
+        "old_start_s": 42210.0,
+        "old_stop_s": 44558.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110603_20250814154330__V43CAL_00166"
+      },
+      {
+        "new_start_s": 70167.0,
+        "new_stop_s": 72084.0,
+        "old_start_s": 71868.0,
+        "old_stop_s": 73785.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110603_20250814235748"
+      },
+      {
+        "new_start_s": 70167.0,
+        "new_stop_s": 72084.0,
+        "old_start_s": 71868.0,
+        "old_stop_s": 73785.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110603_20250814235748__V43CAL_00247"
+      },
+      {
+        "new_start_s": 13871.0,
+        "new_stop_s": 16074.0,
+        "old_start_s": 12018.0,
+        "old_stop_s": 14221.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110604_20250814072018__V43CAL_00244"
+      },
+      {
+        "new_start_s": 17868.0,
+        "new_stop_s": 19727.0,
+        "old_start_s": 16548.0,
+        "old_stop_s": 18407.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110609_20250814083548"
+      },
+      {
+        "new_start_s": 56111.0,
+        "new_stop_s": 58872.0,
+        "old_start_s": 53806.0,
+        "old_stop_s": 56567.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110706_20250814185646"
+      },
+      {
+        "new_start_s": 56111.0,
+        "new_stop_s": 58872.0,
+        "old_start_s": 53806.0,
+        "old_stop_s": 56567.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110706_20250814185646__V43CAL_00140"
+      },
+      {
+        "new_start_s": 56111.0,
+        "new_stop_s": 58872.0,
+        "old_start_s": 53806.0,
+        "old_stop_s": 56567.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110706_20250814185646__V43CAL_00275"
+      },
+      {
+        "new_start_s": 57057.0,
+        "new_stop_s": 59200.0,
+        "old_start_s": 58998.0,
+        "old_stop_s": 61141.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110709_20250814202318"
+      },
+      {
+        "new_start_s": 57057.0,
+        "new_stop_s": 59200.0,
+        "old_start_s": 58998.0,
+        "old_stop_s": 61141.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110709_20250814202318__V43CAL_00197"
+      },
+      {
+        "new_start_s": 52038.0,
+        "new_stop_s": 54801.0,
+        "old_start_s": 49666.0,
+        "old_stop_s": 52429.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110801_20250814174746"
+      },
+      {
+        "new_start_s": 9533.0,
+        "new_stop_s": 11422.0,
+        "old_start_s": 11274.0,
+        "old_stop_s": 13163.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110802_20250814070754"
+      },
+      {
+        "new_start_s": 1388.0,
+        "new_stop_s": 3522.0,
+        "old_start_s": 3238.0,
+        "old_stop_s": 5372.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110803_20250814045358"
+      },
+      {
+        "new_start_s": 57057.0,
+        "new_stop_s": 60079.0,
+        "old_start_s": 54504.0,
+        "old_stop_s": 57526.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110804_20250814190824__V43CAL_00189"
+      },
+      {
+        "new_start_s": 85678.0,
+        "new_stop_s": 86400.0,
+        "old_start_s": 83222.0,
+        "old_stop_s": 86222.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110806_20250815030702"
+      },
+      {
+        "new_start_s": 85678.0,
+        "new_stop_s": 86400.0,
+        "old_start_s": 83222.0,
+        "old_stop_s": 86222.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110806_20250815030702__V43CAL_00173"
+      },
+      {
+        "new_start_s": 24012.0,
+        "new_stop_s": 25923.0,
+        "old_start_s": 22385.0,
+        "old_stop_s": 24296.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110808_20250814101305"
+      },
+      {
+        "new_start_s": 84179.0,
+        "new_stop_s": 86400.0,
+        "old_start_s": 81603.0,
+        "old_stop_s": 84261.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110808_20250815024003"
+      },
+      {
+        "new_start_s": 52859.0,
+        "new_stop_s": 54765.0,
+        "old_start_s": 54456.0,
+        "old_stop_s": 56362.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110903_20250814190736"
+      },
+      {
+        "new_start_s": 51383.0,
+        "new_stop_s": 54049.0,
+        "old_start_s": 53682.0,
+        "old_stop_s": 56348.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1110904_20250814185442"
+      },
+      {
+        "new_start_s": 1024.0,
+        "new_stop_s": 3478.0,
+        "old_start_s": 3026.0,
+        "old_stop_s": 5480.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1111001_20250814045026"
+      },
+      {
+        "new_start_s": 1024.0,
+        "new_stop_s": 3478.0,
+        "old_start_s": 3026.0,
+        "old_stop_s": 5480.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1111001_20250814045026__V43CAL_00240"
+      },
+      {
+        "new_start_s": 1024.0,
+        "new_stop_s": 3478.0,
+        "old_start_s": 3026.0,
+        "old_stop_s": 5480.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1111001_20250814045026__V43CAL_00300"
+      },
+      {
+        "new_start_s": 75516.0,
+        "new_stop_s": 77363.0,
+        "old_start_s": 76842.0,
+        "old_stop_s": 78689.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1111001_20250815012042"
+      },
+      {
+        "new_start_s": 26599.0,
+        "new_stop_s": 28963.0,
+        "old_start_s": 24694.0,
+        "old_stop_s": 27058.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1111003_20250814105134"
+      },
+      {
+        "new_start_s": 57843.0,
+        "new_stop_s": 60741.0,
+        "old_start_s": 60163.0,
+        "old_stop_s": 63061.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1111004_20250814204243"
+      },
+      {
+        "new_start_s": 57843.0,
+        "new_stop_s": 60741.0,
+        "old_start_s": 60163.0,
+        "old_stop_s": 63061.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1111004_20250814204243__V43CAL_00123"
+      },
+      {
+        "new_start_s": 30902.0,
+        "new_stop_s": 33221.0,
+        "old_start_s": 28783.0,
+        "old_stop_s": 31102.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1111007_20250814115943"
+      },
+      {
+        "new_start_s": 53353.0,
+        "new_stop_s": 56067.0,
+        "old_start_s": 51073.0,
+        "old_stop_s": 53787.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite1111007_20250814181113"
+      },
+      {
+        "new_start_s": 72776.0,
+        "new_stop_s": 75466.0,
+        "old_start_s": 70546.0,
+        "old_stop_s": 73236.0,
+        "relay_id": "TIANLIAN_2-03_53100",
+        "required_duration_s": 600.0,
+        "task_id": "CM_Satellite111_20250814233546"
+      }
+    ],
+    "rule": "tracking task uses one candidate-relay window sufficient for its full duration",
+    "tracking_rows_repaired": 48,
+    "transmission_tasks_changed": false,
+    "version": "v05_tracking_window_repaired_20260805"
+  },
+  "ground_station_ids": [
+    "Beijing_Station",
+    "Kashi_Ground_Station",
+    "Sanya_Ground_Station"
+  ],
+  "ground_station_window_path": "code/data/ground_station_windows_seconds.csv",
+  "ground_stations_enabled": true,
+  "relay_candidate_file": "relay_candidates.csv",
+  "relay_candidate_file_sha256": "85cc4ed9c593cdc200a0c5fb3fad9769d9338a0357966e2cf526f874c5c8ce3c",
+  "relay_ids": [
+    "TIANLIAN_2-03_53100"
+  ],
+  "resampling": {
+    "capacity_proxy": {
+      "ground_station_credited": false,
+      "horizon_s": 86400.0,
+      "ma_gross_rate_mbps": 15.0,
+      "ma_max_concurrent_cells": 4,
+      "sa_channels_per_relay": 2,
+      "sa_rate_mbps_each": 50.0
+    },
+    "minimum_duration_s": 600.0,
+    "minimum_volume_mbit": 1000.0,
+    "statistics": {
+      "duration_s": 344535.20000000007,
+      "load_after": 0.8127182001140635,
+      "load_before": 0.720833038982823,
+      "relay_count": 1.0,
+      "scale": 1.0,
+      "volume_mbit": 1471576.7029999997
+    },
+    "target_capacity_load": 0.85,
+    "version": "v04_capacity_normalized_20260805"
+  },
+  "scenario_id": "G03-N800-R1",
+  "schema": "v4.8-joint-relay-scenario-input-0.4",
+  "scope": "joint_relay_payload",
+  "seed": 42,
+  "semantics": {
+    "fixed_association_files_remain_baseline_only": true,
+    "legacy_assignment_is_provenance_only": true,
+    "main_input_is_one_global_task_file": true,
+    "relay_portfolio_is_explicit_candidate_data": true
+  },
+  "source_task_file": "v03_release_tasks.csv",
+  "task_count": 800,
+  "task_file": "tasks.csv",
+  "task_file_sha256": "8391b5250ee29f52f2dc2db8efdb8972ba8e5b630f83147961f88695cf0bdc48",
+  "task_ids_unique": true,
+  "volume_count": 400
+}

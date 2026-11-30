@@ -1,0 +1,2 @@
+ScenarioID,Seed,RelayID,CandidateRole,WindowSource
+B02-N600-MIX-V50,42,TIANLIAN_2-01_44076,joint_payload_candidate,code/data/access_windows_seconds.csv

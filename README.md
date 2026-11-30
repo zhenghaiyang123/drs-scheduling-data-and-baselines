@@ -1,98 +1,53 @@
-# Data and baseline results for DRS scheduling experiments
+# CP-ANS for data relay satellite scheduling
 
-This package contains the source data, small-scale reference instances, and baseline results associated with the
-paper *Data Relay Satellite Scheduling with Heterogeneous Access Resources and
-Task-Dependent Completion Requirements*. It is intentionally limited to the
-data and comparison results listed below. The CP-ANS implementation,
-large-scale complete schedule files, sensitivity experiments, and ablation
-experiments are not included.
+Code and benchmark results for *Data Relay Satellite Scheduling with Heterogeneous Access Resources and Task-Dependent Completion Requirements*. Completion-Pattern Adaptive Neighborhood Search (CP-ANS) schedules continuous-service and data-volume requests across relay satellites and ground stations.
 
-## Contents
+## Run a small instance
 
-### `raw_data/`
+From the repository root, with Python 3.10 on Linux:
 
-- `satellite100_tasks.csv`: source task pool used to construct the benchmark
-  instances.
-- `satellite_tasks.csv`: additional task records retained with the source data.
-- `access_windows_seconds.csv`: user-satellite to relay-satellite access
-  windows, expressed in seconds from the beginning of the planning horizon.
-- `ground_station_windows_seconds.csv`: user-satellite to ground-station
-  access windows and rate factors.
-- `satellite_names.csv`: identifiers of user satellites, relay satellites, and
-  ground stations.
-- `antenna_resources.csv`: antenna type, access mode, nominal rate, and
-  switching-time settings.
+```bash
+python3 run_cp_ans.py E40 --budget 35 --out results/E40-smoke
+```
 
-The paper's 24 benchmark scenarios were constructed from this common source
-pool. Task demands were subsequently normalized to the workload settings
-described in the paper. Consequently, the source CSV files are not themselves
-the final 24 scenario instances.
+This is a short installation check. The paper uses 400 seconds. The reference completed weight for E40 is 231. The CP-ANS entry point uses the Python standard library. Gurobi was used separately to compute the published MILP references.
 
-### `small_scale_instances/`
+The output directory contains the schedule in `solution.json` and the solver-independent feasibility result in `summary.json`. To inspect a run:
 
-This directory contains the E40--E100 finite-reference experiment reported in
-the paper. The seven instances contain 40, 50, 60, 70, 80, 90, and 100 tasks,
-respectively, and use a maximum of two positive service segments for each
-data-volume task.
+```bash
+python3 -c "import json; d=json.load(open('results/E40-smoke/summary.json')); print(d['objective'], d['full_model_feasible'], d['errors'])"
+```
 
-- `provenance/` contains the frozen source task pool, relay candidates,
-  ground-station windows, and generation manifest.
-- `raw/gurobi/` contains the Gurobi logs, summaries, and validated solutions.
-- `raw/algorithm/` contains the corresponding CP-ANS summaries.
-- `results.csv` and `results.json` provide the machine-readable comparison.
-- The directory's own `README.md` describes the experimental protocol and
-  included files.
+## Run the paper configuration
 
-Gurobi proves optimality for E40--E90. CP-ANS reaches the same objective in
-all six cases. For E100, Gurobi terminates at the 3,600-s limit with incumbent
-540 and best bound 577, while CP-ANS obtains a full-model-feasible solution of
-value 577.
+```bash
+python3 run_cp_ans.py G06 --seed 42 --out results/G06-s42
+python3 run_cp_ans.py M20-R2 --seed 42 --out results/M20-R2-s42
+```
 
-### `baseline_results/`
+The entry point uses one worker, a 400-second wall-clock budget and the search parameters in [solver_flags.json](benchmark/solver_flags.json). It enables D-UCB over the ruin–recreate scales. The large-instance comparison uses the same frozen MA plan for all methods in each instance–seed pair. The runner extracts the corresponding plan from [ma_plans.zip](benchmark/ma_plans.zip) into the run directory. The small-instance comparisons construct their plans within the run and use the normal stopping rule. Run time and the final incumbent can vary with the machine and load.
 
-- `final_detail.csv`: one record for every baseline method, scenario, and
-  algorithmic seed.
-- `final_summary.csv`: five-run mean results for every baseline method and
-  scenario.
+Large-instance labels are T01–T06, U01–U06, G01–G06 and B01–B06. B06 and T05 refer to the same instance and share their five runs. Run seeds are 42–46, with the input seed fixed at 42. Small instances are E40 through E100 in increments of ten, plus M20-R2. Use a separate output directory for each run.
 
-The method codes are:
+To inspect how the shared configurations were selected, the plan builder is also included. For example:
 
-- `ga`: genetic algorithm;
-- `alns`: adaptive large-neighborhood search;
-- `ha_rp`: priority-greedy heuristic;
-- `ha_tfd`: time-freedom-greedy heuristic.
+```bash
+python3 code/experiments/build_shared_provider_plan.py --input-root benchmark --scenario G06-N800-R3 --task-count 800 --input-seed 42 --run-seed 42 --max-fragments 2 --payload-profile two_sa_50_ma15 --selection-task-cap 200 --selection-time-s 90 --out results/G06-plan.json
+```
 
-`weighted_completion_rate` (WCR) is the completed task weight divided by the
-total task weight. `task_completion_rate` (TCR) is the fraction of completed
-tasks. `objective` is the total completed task weight. All recorded baseline
-solutions passed the solver-independent feasibility validator used in the
-paper.
+## Data and results
 
-### `main_experiment_summary/`
+| Path | Contents |
+|---|---|
+| [raw_data](raw_data/) | Source requests, relay and direct-ground windows, rates, and resource identifiers |
+| [benchmark/scenarios](benchmark/scenarios/) | Frozen scheduling inputs and manifests, including the two-relay M20-R2 case. The E cases take the corresponding number of tasks from T01 using the paper's input loader. |
+| [code](code/) | CP-ANS implementation, configuration-plan builder and feasibility checks |
+| [main comparison](main_experiment_summary/main_comparison.csv) | Five-run mean WCR for the seven methods at each of the 24 scenario labels |
+| [CP-ANS runs](main_experiment_summary/cp_ans_runs.csv) | 115 runs on 23 unique large instances |
+| [baseline runs](baseline_results/final_detail.csv) | 690 runs covering six comparison methods, five seeds and 23 unique instances |
+| [baseline summaries](baseline_results/final_summary.csv) | Scenario means and sample standard deviations for the six comparison methods, including the T05/B06 alias |
+| [small instances](small_scale_instances/) | Single- and dual-relay MILP comparisons and normal-stop CP-ANS results |
 
-`main_comparison.csv` reports the five-run mean WCR of CP-ANS and the four
-baseline methods for each of the 24 scenarios. It is included only to document
-the main comparison reported in the paper; per-run CP-ANS results are not part
-of this package.
+WCR is completed task weight divided by total task weight. CSV rate fields use fractions; `margin_pp` is in percentage points. Across the 24 scenario labels, mean WCR is 86.77% for CP-ANS, 77.89% for ALNS, 77.68% for the adapted Gu et al. method, 76.91% for the adapted Wang et al. method, 76.66% for GA, 71.95% for HA-RP and 67.71% for HA-TFD. Counting each of the 23 instances once gives 86.86% for CP-ANS and an average margin of 8.73 percentage points over the best baseline on each instance.
 
-Across the 24 scenarios, the mean WCR values are:
-
-| Method | Mean WCR |
-|---|---:|
-| CP-ANS | 84.10% |
-| Genetic algorithm | 75.54% |
-| Adaptive large-neighborhood search | 75.77% |
-| Priority greedy | 75.26% |
-| Time-freedom greedy | 68.68% |
-
-CP-ANS has the highest five-run mean WCR in all 24 scenarios and exceeds the
-strongest baseline in each scenario by an average of 7.76 percentage points.
-Each method used one CPU worker and the common 400-s protocol described in the
-paper.
-
-## Notes on use
-
-The identifiers and timestamps in `raw_data/` are preserved as used in the
-study. Users of the package should cite the associated paper when reporting
-results derived from these files. Questions about the data or experimental
-protocol may be directed to the corresponding author.
+The [initial submission snapshot](https://github.com/zhenghaiyang123/drs-scheduling-data-and-baselines/tree/c66963f4323144186dda045a5d54ca5e6dc53d69) preserves the original four-baseline comparison.

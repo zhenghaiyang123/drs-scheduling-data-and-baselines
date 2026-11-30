@@ -1,40 +1,9 @@
-# E40--E100 finite-reference instances and results
+# Small-instance references
 
-This directory contains the E40--E100 instances and results used for the
-finite-reference comparison reported in the paper. It includes the source
-inputs, Gurobi outputs, CP-ANS summaries, and machine-readable comparison
-tables.
+[results.csv](results.csv) and [results.json](results.json) report the revised finite-segment MILP comparison. [cp_ans_runs.csv](cp_ans_runs.csv) contains the five normal-stop CP-ANS runs per instance (seeds 42–46, one worker, 400-second budget, K = 2). Rates and relative gaps in these tables are fractions.
 
-## Scope
+E40–E100 contain 40 to 100 tasks with one relay and three ground stations. M20-R2 contains 20 tasks with two relays and three ground stations. Use the [root entry point](../README.md) to run any case; the frozen inputs are in [benchmark/scenarios](../benchmark/scenarios/).
 
-- Source scenario template: `T01-N200`
-- Input seed: `42`; run seed: `42`
-- Task counts: `40, 50, 60, 70, 80, 90, 100`
-- Task mix: V50
-- Provider template: one relay and three ground stations
-- Maximum volume fragments: `2`
-- Gurobi: one thread, 3600-second solver limit, 8-GB soft memory limit
-- Algorithm: CP-ANS with a 400-second end-to-end budget and one worker per
-  case, with termination at the Gurobi-certified
-  optimum (E40--E90) or the Gurobi bound (E100)
+Gurobi solved its finite candidate model to optimality on E40–E90 and M20-R2. On E100 its time-limit incumbent was 540 and its best bound was 577. CP-ANS obtained a feasible schedule of weight 577. On M20-R2 both methods obtained weight 119. The independent Gurobi model caps candidate generation at 5,000 per task.
 
-E100 was run with the explicit target value 577 after the time-limited Gurobi
-run reported that bound. Its summary records the target, termination reason,
-and full-model validation result.
-
-## Evidence layout
-
-- `raw/gurobi/`: Gurobi logs, solutions, summaries, and matrix summary
-- `raw/algorithm/`: CP-ANS summaries and matrix summary
-- `provenance/`: frozen manifest, task pool, relay candidates, and ground
-  station window input used by the runs
-- `results.csv`: one row per task count with objective, status, validation,
-  runtime, and observed speed ratio
-- `results.json`: the same records plus hashes and run parameters
-
-Gurobi reports `OPTIMAL` with zero gap on E40--E90. On E100 it reaches the
-3,600-second limit with incumbent 540 and bound 577; CP-ANS supplies a
-full-model-feasible schedule of value 577. Candidate-cap activity is retained
-explicitly in `results.csv`; no claim is made about an uncapped candidate
-universe. Algorithm results are accepted only when full-model validation
-passes without errors.
+The single-relay Gurobi records reused in the revision are in [raw/gurobi](raw/gurobi/). The [provenance](provenance/) directory contains the original T01 inputs. The files under [raw/algorithm](raw/algorithm/) document the earlier target-stop experiment from the initial submission. Use [cp_ans_runs.csv](cp_ans_runs.csv) for the revised results.

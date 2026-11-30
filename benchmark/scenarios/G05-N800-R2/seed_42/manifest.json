@@ -1,0 +1,61 @@
+{
+  "continuous_count": 400,
+  "coverage_repair": {
+    "repairs": [],
+    "rule": "tracking task uses one candidate-relay window sufficient for its full duration",
+    "tracking_rows_repaired": 0,
+    "transmission_tasks_changed": false,
+    "version": "v05_tracking_window_repaired_20260805"
+  },
+  "ground_station_ids": [
+    "Beijing_Station",
+    "Kashi_Ground_Station",
+    "Sanya_Ground_Station"
+  ],
+  "ground_station_window_path": "code/data/ground_station_windows_seconds.csv",
+  "ground_stations_enabled": true,
+  "relay_candidate_file": "relay_candidates.csv",
+  "relay_candidate_file_sha256": "95266b40fdfd9436adc78aa2d8326d205faa44ce46024368466cafd522a2bff5",
+  "relay_ids": [
+    "TIANLIAN_2-02_50005",
+    "TIANLIAN_2-03_53100"
+  ],
+  "resampling": {
+    "capacity_proxy": {
+      "ground_station_credited": false,
+      "horizon_s": 86400.0,
+      "ma_gross_rate_mbps": 15.0,
+      "ma_max_concurrent_cells": 4,
+      "sa_channels_per_relay": 2,
+      "sa_rate_mbps_each": 50.0
+    },
+    "minimum_duration_s": 600.0,
+    "minimum_volume_mbit": 1000.0,
+    "statistics": {
+      "duration_s": 344535.20000000007,
+      "load_after": 0.40635910005703174,
+      "load_before": 0.3604165194914115,
+      "relay_count": 2.0,
+      "scale": 1.0,
+      "volume_mbit": 1471576.7029999997
+    },
+    "target_capacity_load": 0.85,
+    "version": "v04_capacity_normalized_20260805"
+  },
+  "scenario_id": "G05-N800-R2",
+  "schema": "v4.8-joint-relay-scenario-input-0.4",
+  "scope": "joint_relay_payload",
+  "seed": 42,
+  "semantics": {
+    "fixed_association_files_remain_baseline_only": true,
+    "legacy_assignment_is_provenance_only": true,
+    "main_input_is_one_global_task_file": true,
+    "relay_portfolio_is_explicit_candidate_data": true
+  },
+  "source_task_file": "v03_release_tasks.csv",
+  "task_count": 800,
+  "task_file": "tasks.csv",
+  "task_file_sha256": "934df3d18c13746ecd5fadec41f3f70f2692ee054fa686858beac02d45b1549b",
+  "task_ids_unique": true,
+  "volume_count": 400
+}
