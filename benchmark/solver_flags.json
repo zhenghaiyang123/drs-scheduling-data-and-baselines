@@ -1,0 +1,16 @@
+{
+  "--deterministic-catalogue": null,
+  "--ducb-operator-selection": null,
+  "--max-fragments": 2,
+  "--ablate": "shift,ejection",
+  "--base-job-cap": 700,
+  "--rich-task-cap": 512,
+  "--columns-per-task": 32,
+  "--catalogue-cap": 32,
+  "--placements": "default",
+  "--ducb-discount": 0.8,
+  "--ducb-exploration": 1.0,
+  "--neighborhood-size": 8,
+  "--m2-deterministic-rich": null,
+  "--disable-initial-ranking": "weight_to_burden"
+}

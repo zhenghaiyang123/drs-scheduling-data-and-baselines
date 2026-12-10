@@ -1,0 +1,168 @@
+{'strict_mip_memory': {'candidates': {'rss_mb': 38.40625, 'peak_rss_mb': 45.16796875}}}
+Set parameter LicenseID to value 2846188
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 3600
+Set parameter Threads to value 1
+Set parameter Seed to value 42
+Set parameter Presolve to value 0
+Set parameter PreSparsify to value -1
+Set parameter Method to value 2
+Set parameter Crossover to value 1
+Set parameter NodeMethod to value 1
+Set parameter SoftMemLimit to value 8
+Set parameter MIPFocus to value 1
+Set parameter Heuristics to value 0.2
+Set parameter NodefileStart to value 0.5
+Set parameter NoRelHeurTime to value 0
+{'strict_mip_memory': {'ma_lane_variables': {'rss_mb': 77.33984375, 'peak_rss_mb': 77.33984375}}}
+{'strict_mip_memory': {'variables_and_task_rows': {'rss_mb': 97.56640625, 'peak_rss_mb': 97.56640625}}}
+{'strict_mip_memory': {'sa_user_switch_rows': {'rss_mb': 118.0625, 'peak_rss_mb': 120.015625}}}
+{'strict_mip_memory': {'ma_user_switch_rows': {'rss_mb': 135.37109375, 'peak_rss_mb': 135.37109375}}}
+{'strict_mip_memory': {'interval_family_terminal': {'rss_mb': 143.37109375, 'peak_rss_mb': 148.26171875}}}
+{'strict_mip_memory': {'interval_family_block': {'rss_mb': 156.1640625, 'peak_rss_mb': 156.1640625}}}
+{'strict_mip_memory': {'interval_family_capacity': {'rss_mb': 159.46484375, 'peak_rss_mb': 159.46484375}}}
+{'strict_mip_memory': {'interval_family_beam': {'rss_mb': 160.23828125, 'peak_rss_mb': 160.23828125}}}
+{'strict_mip_memory': {'interval_family_correlator': {'rss_mb': 160.9609375, 'peak_rss_mb': 160.9609375}}}
+{'strict_mip_memory': {'interval_family_aggregate': {'rss_mb': 162.9921875, 'peak_rss_mb': 162.9921875}}}
+{'strict_mip_memory': {'interval_family_ma_lane': {'rss_mb': 170.2109375, 'peak_rss_mb': 170.2109375}}}
+{'strict_mip_memory': {'model_updated': {'rss_mb': 209.2421875, 'peak_rss_mb': 209.2421875}}}
+{'strict_mip_build': {'raw_candidate_count': 61856, 'raw_candidate_count_is_lower_bound': True, 'kept_candidate_count': 61850, 'capped_task_count': 6, 'kept_task_provider_pair_count': 100, 'kept_task_provider_window_count': 339, 'kept_candidate_mode_counts': {'CDM-4': 5019, 'CF-2X3': 11149, 'FDM-2': 1912, 'SA': 43770}, 'raw_candidates_per_task': {'DM_Satellite1110105_20250814141124': 5001, 'DM_Satellite1110309_20250815022750': 1543, 'DM_Satellite1110606_20250815024708': 5001, 'DM_Satellite1110903_20250814210611': 5001, 'CM_Satellite1110305_20250814063000__V43CAL_00245': 176, 'DM_Satellite1110807_20250814154152': 2194, 'CM_Satellite1110704_20250814214921': 225, 'DM_Satellite1110204_20250814103458': 1224, 'CM_Satellite1110701_20250814085552': 232, 'CM_Satellite1110101_20250814235231': 24, 'CM_Satellite111_20250814081129': 64, 'DM_Satellite1110801_20250814093544': 463, 'CM_Satellite1110405_20250814172146': 64, 'DM_Satellite1110407_20250814083656': 5001, 'CM_Satellite1111001_20250814071511': 296, 'DM_Satellite1111006_20250814164013__V43CAL_00091': 940, 'CM_Satellite1110807_20250815023704__V43CAL_00178': 84, 'CM_Satellite1111002_20250815021757__V43CAL_00231': 184, 'CM_Satellite1110509_20250814134457': 168, 'CM_Satellite1110701_20250814215926__V43CAL_00259': 128, 'DM_Satellite1110205_20250814134555__V43CAL_00074': 1629, 'CM_Satellite1110304_20250814145718__V43CAL_00306': 56, 'CM_Satellite1110206_20250814055654': 8, 'CM_Satellite1110608_20250814100909__V43CAL_00202': 108, 'DM_Satellite1110809_20250814045653': 608, 'DM_Satellite1110202_20250814220955': 3396, 'DM_Satellite1110803_20250814194027': 2599, 'CM_Satellite1110310_20250814191434': 8, 'CM_Satellite1110405_20250814172146__V43CAL_00258': 72, 'DM_Satellite1110908_20250814071853': 4720, 'DM_Satellite1110706_20250814144147__V43CAL_00016': 5001, 'DM_Satellite1110403_20250814195306': 3194, 'CM_Satellite1110805_20250814063129': 234, 'DM_Satellite1110208_20250814161419': 982, 'CM_Satellite1110410_20250814220214__V43CAL_00156': 135, 'DM_Satellite1110104_20250814073217__V43CAL_00115': 5001, 'DM_Satellite1110401_20250814165533': 1034, 'CM_Satellite1110204_20250814040046': 128, 'CM_Satellite1110907_20250814064928': 126, 'DM_Satellite1110310_20250815031648': 4804}, 'raw_candidates_per_task_are_lower_bounds': ['DM_Satellite1110104_20250814073217__V43CAL_00115', 'DM_Satellite1110105_20250814141124', 'DM_Satellite1110407_20250814083656', 'DM_Satellite1110606_20250815024708', 'DM_Satellite1110706_20250814144147__V43CAL_00016', 'DM_Satellite1110903_20250814210611'], 'kept_candidates_per_task': {'DM_Satellite1110105_20250814141124': 5000, 'DM_Satellite1110309_20250815022750': 1543, 'DM_Satellite1110606_20250815024708': 5000, 'DM_Satellite1110903_20250814210611': 5000, 'CM_Satellite1110305_20250814063000__V43CAL_00245': 176, 'DM_Satellite1110807_20250814154152': 2194, 'CM_Satellite1110704_20250814214921': 225, 'DM_Satellite1110204_20250814103458': 1224, 'CM_Satellite1110701_20250814085552': 232, 'CM_Satellite1110101_20250814235231': 24, 'CM_Satellite111_20250814081129': 64, 'DM_Satellite1110801_20250814093544': 463, 'CM_Satellite1110405_20250814172146': 64, 'DM_Satellite1110407_20250814083656': 5000, 'CM_Satellite1111001_20250814071511': 296, 'DM_Satellite1111006_20250814164013__V43CAL_00091': 940, 'CM_Satellite1110807_20250815023704__V43CAL_00178': 84, 'CM_Satellite1111002_20250815021757__V43CAL_00231': 184, 'CM_Satellite1110509_20250814134457': 168, 'CM_Satellite1110701_20250814215926__V43CAL_00259': 128, 'DM_Satellite1110205_20250814134555__V43CAL_00074': 1629, 'CM_Satellite1110304_20250814145718__V43CAL_00306': 56, 'CM_Satellite1110206_20250814055654': 8, 'CM_Satellite1110608_20250814100909__V43CAL_00202': 108, 'DM_Satellite1110809_20250814045653': 608, 'DM_Satellite1110202_20250814220955': 3396, 'DM_Satellite1110803_20250814194027': 2599, 'CM_Satellite1110310_20250814191434': 8, 'CM_Satellite1110405_20250814172146__V43CAL_00258': 72, 'DM_Satellite1110908_20250814071853': 4720, 'DM_Satellite1110706_20250814144147__V43CAL_00016': 5000, 'DM_Satellite1110403_20250814195306': 3194, 'CM_Satellite1110805_20250814063129': 234, 'DM_Satellite1110208_20250814161419': 982, 'CM_Satellite1110410_20250814220214__V43CAL_00156': 135, 'DM_Satellite1110104_20250814073217__V43CAL_00115': 5000, 'DM_Satellite1110401_20250814165533': 1034, 'CM_Satellite1110204_20250814040046': 128, 'CM_Satellite1110907_20250814064928': 126, 'DM_Satellite1110310_20250815031648': 4804}, 'candidate_generation_s': 0.22719475254416466, 'objective_audit': {'theoretical_objective_bound': 239.0, 'objective_coeff_count_expected': 40, 'explicit_model_upper_bound': True}, 'gurobi_cold_start_parameters': {'presolve': 0, 'pre_sparsify': -1, 'root_method': 2, 'root_crossover': 1, 'node_method': 1, 'no_rel_heur_time_s': 0.0, 'soft_mem_limit_gb': 8.0, 'mip_focus': 1, 'heuristics': 0.2, 'nodefile_start_gb': 0.5, 'no_rel_heuristic_s': 0.0, 'external_mip_start': False}, 'exact_atom_count': 4073, 'interval_load_formulation': {'terminal': {'stream_count': 35, 'interval_count': 61850, 'load_variable_count': 3232, 'balance_row_count': 3232, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 1.0, 'stream_scale_max': 1.0}, 'block': {'stream_count': 14, 'interval_count': 61850, 'load_variable_count': 9846, 'balance_row_count': 9846, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 1.0, 'stream_scale_max': 1.0}, 'capacity': {'stream_count': 15, 'interval_count': 50416, 'load_variable_count': 9156, 'balance_row_count': 9156, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 1.0, 'stream_scale_max': 1.0}, 'beam': {'stream_count': 3, 'interval_count': 18080, 'load_variable_count': 1932, 'balance_row_count': 1932, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 2.0, 'stream_scale_max': 4.0}, 'correlator': {'stream_count': 3, 'interval_count': 18080, 'load_variable_count': 1932, 'balance_row_count': 1932, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 2.0, 'stream_scale_max': 4.0}, 'aggregate': {'stream_count': 3, 'interval_count': 23222, 'load_variable_count': 5027, 'balance_row_count': 5027, 'activation_row_count': 5027, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 12.0, 'stream_scale_max': 15.0}, 'ma_lane': {'stream_count': 4, 'interval_count': 57347, 'load_variable_count': 4109, 'balance_row_count': 4109, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 1.0, 'stream_scale_max': 1.0}}, 'interval_preparation_term_count': 5142, 'sa_user_switch_row_count': 40692, 'sa_user_switch_predecessor_term_count': 3140507, 'sa_user_switching': {'row_count': 40692, 'predecessor_terms': 3140507, 'switch_row_count': 40692, 'switch_predecessor_term_count': 3140507, 'prefix_variable_count': 9674, 'prefix_row_count': 9674, 'prefix_relation_nonzeros': 106753, 'fallback_resource_count': 0, 'prefix_count_scale_min': 56.753854494650845, 'prefix_count_scale_max': 113.34019587066187, 'formulation': 'cumulative_prefix_with_heterogeneous_fallback'}, 'ma_user_switch_row_count': 48741, 'ma_user_switch_predecessor_term_count': 1904543, 'ma_switching': {'row_count': 48741, 'predecessor_terms': 1904543, 'switch_row_count': 48741, 'switch_predecessor_term_count': 1904543, 'prefix_variable_count': 7528, 'prefix_row_count': 7528, 'prefix_relation_nonzeros': 129619, 'fallback_provider_count': 0, 'prefix_count_scale_min': 70.84490101623405, 'prefix_count_scale_max': 134.46189051177288, 'formulation': 'cumulative_lane_prefix_with_heterogeneous_fallback', 'lane_variable_count': 57347, 'lane_assignment_row_count': 18080, 'lane_interval_formulation': {'stream_count': 4, 'interval_count': 57347, 'load_variable_count': 4109, 'balance_row_count': 4109, 'activation_row_count': 0, 'redundant_stream_count_skipped': 0, 'normalization': 'per_stream_capacity', 'stream_scale_min': 1.0, 'stream_scale_max': 1.0}}, 'indexed_terminal_row_count': 3232, 'indexed_block_row_count': 9846, 'indexed_capacity_row_count': 18047, 'indexed_preparation_atom_term_count': 5142, 'redundant_atomic_row_count_skipped': 0, 'memory_by_phase_mb': {'candidates': {'rss_mb': 38.40625, 'peak_rss_mb': 45.16796875}, 'ma_lane_variables': {'rss_mb': 77.33984375, 'peak_rss_mb': 77.33984375}, 'variables_and_task_rows': {'rss_mb': 97.56640625, 'peak_rss_mb': 97.56640625}, 'sa_user_switch_rows': {'rss_mb': 118.0625, 'peak_rss_mb': 120.015625}, 'ma_user_switch_rows': {'rss_mb': 135.37109375, 'peak_rss_mb': 135.37109375}, 'interval_family_terminal': {'rss_mb': 143.37109375, 'peak_rss_mb': 148.26171875}, 'interval_family_block': {'rss_mb': 156.1640625, 'peak_rss_mb': 156.1640625}, 'interval_family_capacity': {'rss_mb': 159.46484375, 'peak_rss_mb': 159.46484375}, 'interval_family_beam': {'rss_mb': 160.23828125, 'peak_rss_mb': 160.23828125}, 'interval_family_correlator': {'rss_mb': 160.9609375, 'peak_rss_mb': 160.9609375}, 'interval_family_aggregate': {'rss_mb': 162.9921875, 'peak_rss_mb': 162.9921875}, 'interval_family_ma_lane': {'rss_mb': 170.2109375, 'peak_rss_mb': 170.2109375}, 'model_updated': {'rss_mb': 209.2421875, 'peak_rss_mb': 209.2421875}}, 'model_build_s': 6.851529825478792, 'num_variables': 187683, 'num_constraints': 208285, 'num_nonzeros': 1663025}}
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Xeon(R) Silver 4314 CPU @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  3600
+SoftMemLimit  8
+Method  2
+Crossover  1
+Heuristics  0.2
+MIPFocus  1
+NodefileStart  0.5
+NodeMethod  1
+Presolve  0
+Seed  42
+Threads  1
+
+Optimize a model with 208285 rows, 187683 columns and 1663025 nonzeros (Max)
+Model fingerprint: 0x4112f211
+Model has 40 linear objective coefficients
+Variable types: 52436 continuous, 135247 integer (135247 binary)
+Coefficient statistics:
+  Matrix range     [9e-04, 9e+01]
+  Objective range  [1e+00, 1e+01]
+  Bounds range     [1e+00, 1e+02]
+  RHS range        [7e-03, 5e+00]
+
+Found heuristic solution: objective -0.0000000
+Variable types: 29639 continuous, 158044 integer (158044 binary)
+
+Root barrier log...
+
+Elapsed ordering time = 5s
+Ordering time: 6.98s
+
+Barrier statistics:
+ Dense cols : 263
+ AA' NZ     : 8.003e+06
+ Factor NZ  : 4.555e+07 (roughly 500 MB of memory)
+ Factor Ops : 2.884e+10 (roughly 1 second per iteration)
+ Threads    : 1
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   6.77342396e+03  7.62949851e+05  6.68e+04 3.97e-01  1.45e+02    12s
+   1   2.30422890e+03  7.89115444e+05  2.03e+04 3.56e+01  4.55e+01    14s
+   2   5.89215204e+02  6.39467062e+05  3.45e+03 1.10e+01  8.44e+00    16s
+   3   4.03665944e+02  3.88173632e+05  1.63e+03 4.28e-01  3.79e+00    18s
+   4   2.89568469e+02  1.95995177e+05  5.00e+02 3.54e-01  1.20e+00    20s
+   5   2.59607621e+02  7.28866199e+04  2.04e+02 2.79e-02  4.28e-01    23s
+   6   2.51227180e+02  4.56812320e+04  1.23e+02 1.51e-02  2.48e-01    26s
+   7   2.31141688e+02  2.28690859e+04  2.89e+01 6.79e-03  7.89e-02    28s
+   8   2.29793248e+02  1.55545899e+04  1.28e+01 4.28e-03  4.44e-02    30s
+   9   2.30081419e+02  1.11914452e+04  6.55e+00 2.88e-03  2.85e-02    33s
+  10   2.30435702e+02  3.34689136e+03  1.16e+00 7.61e-04  7.25e-03    36s
+  11   2.30801842e+02  8.85775163e+02  1.85e-01 1.19e-04  1.44e-03    40s
+  12   2.30927385e+02  5.25667632e+02  4.50e-02 5.45e-05  6.14e-04    42s
+  13   2.30984781e+02  3.02298247e+02  7.65e-03 1.50e-05  1.46e-04    45s
+  14   2.30998945e+02  2.32021534e+02  3.72e-04 7.02e-07  2.32e-06    47s
+  15   2.30999999e+02  2.31001022e+02  7.82e-08 2.20e-08  2.07e-09    49s
+  16   2.31000000e+02  2.31000001e+02  1.58e-10 4.72e-12  2.04e-12    51s
+
+Barrier solved model in 16 iterations and 51.50 seconds (27.79 work units)
+Optimal objective 2.31000000e+02
+
+
+Root crossover log...
+
+    8602 DPushes remaining with DInf 0.0000000e+00                52s
+       0 DPushes remaining with DInf 0.0000000e+00                52s
+
+   62563 PPushes remaining with PInf 0.0000000e+00                52s
+   33988 PPushes remaining with PInf 0.0000000e+00                55s
+    6926 PPushes remaining with PInf 0.0000000e+00                60s
+       0 PPushes remaining with PInf 0.0000000e+00                61s
+
+  Push phase complete: Pinf 0.0000000e+00, Dinf 4.4408921e-14     61s
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   66360    2.3100000e+02   0.000000e+00   0.000000e+00     61s
+Crossover time: 9.92 seconds (13.22 work units)
+
+Root relaxation: objective 2.310000e+02, 66360 iterations, 60.31 seconds (40.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  231.00000    0  679   -0.00000  231.00000      -     -   71s
+     0     0  231.00000    0  671   -0.00000  231.00000      -     -   71s
+H    0     0                     117.0000000  231.00000  97.4%     -   77s
+     0     0  231.00000    0 1110  117.00000  231.00000  97.4%     -   85s
+     0     0  231.00000    0 1100  117.00000  231.00000  97.4%     -   86s
+     0     0  231.00000    0 1076  117.00000  231.00000  97.4%     -   86s
+     0     0  231.00000    0 1070  117.00000  231.00000  97.4%     -   87s
+     0     0  231.00000    0 1094  117.00000  231.00000  97.4%     -   87s
+     0     0  231.00000    0 1048  117.00000  231.00000  97.4%     -   87s
+H    0     0                     214.0000000  231.00000  7.94%     -   93s
+     0     0  231.00000    0 1045  214.00000  231.00000  7.94%     -   94s
+     0     0  231.00000    0  497  214.00000  231.00000  7.94%     -   98s
+     0     0  231.00000    0  479  214.00000  231.00000  7.94%     -   99s
+     0     0  231.00000    0  421  214.00000  231.00000  7.94%     -   99s
+     0     0  231.00000    0   76  214.00000  231.00000  7.94%     -  104s
+H    0     0                     221.0000000  231.00000  4.52%     -  112s
+H    0     0                     231.0000000  231.00000  0.00%     -  112s
+     0     0  231.00000    0   76  231.00000  231.00000  0.00%     -  112s
+
+Cutting planes:
+  Gomory: 27
+  Cover: 45
+  Implied bound: 106
+  Clique: 248
+  MIR: 17
+  StrongCG: 7
+  Flow cover: 28
+  GUB cover: 31
+  Zero half: 32
+  Network: 2
+  RLT: 184
+  Relax-and-lift: 36
+  BQP: 48
+
+Explored 1 nodes (86080 simplex iterations) in 112.64 seconds (81.57 work units)
+Thread count was 1 (of 64 available processors)
+
+Solution count 5: 231 221 214 ... -0
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.310000000000e+02, best bound 2.310000000000e+02, gap 0.0000%
+{
+  "objective": 231.0,
+  "objective_bound": 231.0,
+  "mip_gap": 0.0,
+  "solver_status_name": "OPTIMAL",
+  "feasible": true
+}

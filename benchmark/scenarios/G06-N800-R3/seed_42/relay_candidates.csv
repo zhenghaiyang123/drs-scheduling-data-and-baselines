@@ -1,0 +1,4 @@
+ScenarioID,Seed,RelayID,CandidateRole,WindowSource
+G06-N800-R3,42,TIANLIAN_2-01_44076,joint_payload_candidate,code/data/access_windows_seconds.csv
+G06-N800-R3,42,TIANLIAN_2-02_50005,joint_payload_candidate,code/data/access_windows_seconds.csv
+G06-N800-R3,42,TIANLIAN_2-03_53100,joint_payload_candidate,code/data/access_windows_seconds.csv

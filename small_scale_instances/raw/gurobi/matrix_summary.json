@@ -1,0 +1,89 @@
+{
+  "max_fragments": 2,
+  "results": [
+    {
+      "task_count": 40,
+      "gurobi_objective": 231.0,
+      "gurobi_bound": 231.0,
+      "gurobi_mip_gap": 0.0,
+      "gurobi_status": "OPTIMAL",
+      "gurobi_elapsed_s": 120.154,
+      "gurobi_candidate_count": null,
+      "gurobi_capped_task_count": 6,
+      "gurobi_cap_active": true,
+      "gurobi_strict_validation": true
+    },
+    {
+      "task_count": 50,
+      "gurobi_objective": 273.0,
+      "gurobi_bound": 273.0,
+      "gurobi_mip_gap": 0.0,
+      "gurobi_status": "OPTIMAL",
+      "gurobi_elapsed_s": 194.442,
+      "gurobi_candidate_count": null,
+      "gurobi_capped_task_count": 9,
+      "gurobi_cap_active": true,
+      "gurobi_strict_validation": true
+    },
+    {
+      "task_count": 60,
+      "gurobi_objective": 342.0,
+      "gurobi_bound": 342.0,
+      "gurobi_mip_gap": 0.0,
+      "gurobi_status": "OPTIMAL",
+      "gurobi_elapsed_s": 520.941,
+      "gurobi_candidate_count": null,
+      "gurobi_capped_task_count": 13,
+      "gurobi_cap_active": true,
+      "gurobi_strict_validation": true
+    },
+    {
+      "task_count": 70,
+      "gurobi_objective": 386.0,
+      "gurobi_bound": 386.0,
+      "gurobi_mip_gap": 0.0,
+      "gurobi_status": "OPTIMAL",
+      "gurobi_elapsed_s": 1016.723,
+      "gurobi_candidate_count": null,
+      "gurobi_capped_task_count": 21,
+      "gurobi_cap_active": true,
+      "gurobi_strict_validation": true
+    },
+    {
+      "task_count": 80,
+      "gurobi_objective": 456.0,
+      "gurobi_bound": 456.0,
+      "gurobi_mip_gap": 0.0,
+      "gurobi_status": "OPTIMAL",
+      "gurobi_elapsed_s": 1499.486,
+      "gurobi_candidate_count": null,
+      "gurobi_capped_task_count": 28,
+      "gurobi_cap_active": true,
+      "gurobi_strict_validation": true
+    },
+    {
+      "task_count": 90,
+      "gurobi_objective": 511.0,
+      "gurobi_bound": 511.0,
+      "gurobi_mip_gap": 0.0,
+      "gurobi_status": "OPTIMAL",
+      "gurobi_elapsed_s": 2185.66,
+      "gurobi_candidate_count": null,
+      "gurobi_capped_task_count": 37,
+      "gurobi_cap_active": true,
+      "gurobi_strict_validation": true
+    },
+    {
+      "task_count": 100,
+      "gurobi_objective": 540.0,
+      "gurobi_bound": 577.0,
+      "gurobi_mip_gap": 0.06851851851851852,
+      "gurobi_status": "TIME_LIMIT",
+      "gurobi_elapsed_s": 3631.714,
+      "gurobi_candidate_count": null,
+      "gurobi_capped_task_count": 42,
+      "gurobi_cap_active": true,
+      "gurobi_strict_validation": true
+    }
+  ]
+}
